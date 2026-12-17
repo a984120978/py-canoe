@@ -1,18 +1,15 @@
-# [py-canoe](https://github.com/auto-py-utils/py-canoe)
+# [py-canoe](https://github.com/a984120978/py-canoe)
 
 ## 关于本包
 
 Python 🐍 封装库，通过 COM 接口访问 Vector CANoe 🛶 工具
 
-> **注意：** 正在寻找志愿者来维护和贡献本项目。如有兴趣，请通过 [LinkedIn](https://www.linkedin.com/in/chaitu-ycr/) 联系我。
-
 ## 🔗 实用链接
 
-- [文档](https://auto-py-utils.github.io/py-canoe/)
-- [PyPI 包](https://pypi.org/project/py-canoe/)
-- [GitHub 发布页](https://github.com/auto-py-utils/py-canoe/releases)
-- [提交问题 / 请求功能](https://github.com/auto-py-utils/py-canoe/issues/new/choose)
-- [Fork 仓库](https://github.com/auto-py-utils/py-canoe/fork) 并创建 Pull Request 来贡献本项目，或在 LinkedIn 上发送你的 GitHub 用户名，我会将你添加为协作者。
+- [文档](docs/src_manual.md)
+- [GitHub 发布页](https://github.com/a984120978/py-canoe/releases)
+- [提交问题 / 请求功能](https://github.com/a984120978/py-canoe/issues/new/choose)
+- [Fork 仓库](https://github.com/a984120978/py-canoe/fork) 并创建 Pull Request 来贡献本项目。
 - [Vector CANoe 文档](https://help.vector.com/CANoeDEFamily/index.html)
 
 ## 前提条件
@@ -27,37 +24,29 @@ Python 🐍 封装库，通过 COM 接口访问 Vector CANoe 🛶 工具
 ### 标准方式
 
 ```bash
+# 克隆仓库
+git clone https://github.com/a984120978/py-canoe.git
+cd py-canoe
+
 # 安装 py-canoe 包
-pip install py-canoe
+pip install -e .
 
-# 升级 py-canoe 包
-pip install py-canoe --upgrade
-
-# 安装 py-canoe 包及所有可选依赖
-pip install py-canoe[all]
+# 安装 py-canoe 包及所有可选依赖（robot + database）
+pip install -e ".[all]"
 ```
 
 ### 使用 Astral UV
 
 ```bash
-# 安装 py-canoe 包
-uv pip install py-canoe
+# 克隆仓库
+git clone https://github.com/a984120978/py-canoe.git
+cd py-canoe
 
-# 升级 py-canoe 包
-uv pip install py-canoe --upgrade
-
-# 安装 py-canoe 包及所有可选依赖
-uv pip install py-canoe[all]
-
-# 将 py-canoe 添加为 pyproject.toml 的依赖
-uv add py-canoe
-
-# 将 py-canoe 包及所有可选依赖添加到 pyproject.toml
-uv add py-canoe[all]
-
-# 升级 pyproject.toml 中的 py-canoe 包
-uv update py-canoe
+# 创建环境并安装 py-canoe 包及所有可选依赖
+uv sync --all-extras
 ```
+
+可选依赖组：`robot`（Robot Framework）、`database`（canmatrix、lxml），或用 `all` 一次装齐。
 
 ---
 

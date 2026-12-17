@@ -1,19 +1,16 @@
-# [py-canoe](https://github.com/auto-py-utils/py-canoe)
+# [py-canoe](https://github.com/a984120978/py-canoe)
 
 ## about package
 
 Python 🐍 Package for accessing Vector CANoe 🛶 Tool via COM Interface
 
-> **Note:** Looking for volunteers to maintain and contribute to this project. If interested, please reach out to me on [LinkedIn](https://www.linkedin.com/in/chaitu-ycr/).
-
 ## 🔗 useful links
 
-- EN [documentation](https://auto-py-utils.github.io/py-canoe/)
-- 🇨🇳 [中文文档 / Chinese Documentation](https://github.com/auto-py-utils/py-canoe/blob/main/README_CN.md)
-- [pypi package](https://pypi.org/project/py-canoe/)
-- [github releases](https://github.com/auto-py-utils/py-canoe/releases)
-- [create issue/request feature **here**](https://github.com/auto-py-utils/py-canoe/issues/new/choose)
-- [fork repo](https://github.com/auto-py-utils/py-canoe/fork) and create pull request to contribute back to this project. or message me your GitHub username in LinkedIn to add you as collaborator.
+- EN [documentation](docs/src_manual.md)
+- 🇨🇳 [中文文档 / Chinese Documentation](README_CN.md)
+- [github releases](https://github.com/a984120978/py-canoe/releases)
+- [create issue/request feature **here**](https://github.com/a984120978/py-canoe/issues/new/choose)
+- [fork repo](https://github.com/a984120978/py-canoe/fork) and create a pull request to contribute back to this project.
 - [vector canoe documentation](https://help.vector.com/CANoeDEFamily/index.html)
 
 ## prerequisites
@@ -28,37 +25,29 @@ Python 🐍 Package for accessing Vector CANoe 🛶 Tool via COM Interface
 ### standard way
 
 ```bash
-# install py-canoe package
-pip install py-canoe
+# clone the repository
+git clone https://github.com/a984120978/py-canoe.git
+cd py-canoe
 
-# upgrade py-canoe package
-pip install py-canoe --upgrade
+# install the package
+pip install -e .
 
-# install py-canoe package with all optional dependencies
-pip install py-canoe[all]
+# install the package with all optional dependencies (robot + database)
+pip install -e ".[all]"
 ```
 
 ### using astral uv
 
 ```bash
-# install py-canoe package
-uv pip install py-canoe
+# clone the repository
+git clone https://github.com/a984120978/py-canoe.git
+cd py-canoe
 
-# upgrade py-canoe package
-uv pip install py-canoe --upgrade
-
-# install py-canoe package with all optional dependencies
-uv pip install py-canoe[all]
-
-# add py-canoe as dependency to your pyproject.toml
-uv add py-canoe
-
-# add py-canoe package with all optional dependencies in your pyproject.toml
-uv add py-canoe[all]
-
-# upgrade py-canoe package in your pyproject.toml
-uv update py-canoe
+# create the environment and install with all optional dependencies
+uv sync --all-extras
 ```
+
+Optional dependency groups: `robot` (Robot Framework), `database` (canmatrix, lxml), or `all` for both.
 
 ---
 
