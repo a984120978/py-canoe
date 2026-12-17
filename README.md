@@ -4,6 +4,19 @@
 
 Python 🐍 Package for accessing Vector CANoe 🛶 Tool via COM Interface
 
+`py-canoe` lets you drive Vector CANoe from Python scripts instead of clicking through the GUI. It talks to a running (or newly launched) CANoe instance over the COM automation interface and covers typical engineering and test automation tasks:
+
+- **Configuration & measurement** — open/close `.cfg` files, start/stop/reset measurements, switch configurations without restarting CANoe, offline (animation / single-step) mode
+- **Signals & variables** — read/write CAN and J1939 signals, check signal state/online, read/write system and environment variables, list namespaces
+- **Diagnostics** — send diagnostic requests (`send_diag_request`) and control TesterPresent
+- **CAPL** — compile CAPL nodes and call CAPL functions
+- **Test automation** — execute test configurations and test modules (with per-case enable/disable by wildcard or regex), fetch results and verdicts
+- **Logging & replay** — add/remove logging blocks, control online logging, configure replay blocks and source logs
+- **Hardware & buses** — enumerate hardware channels, map application channels to hardware, add/remove networks and databases, bus statistics
+- **Headless / server mode** — `Application(enable_events=False)` polls instead of using COM event sinks, suitable for long-running test benches
+
+Typical uses: automated test benches, CI pipelines that need CANoe, batch data collection, and scripting manual GUI steps.
+
 ## 🔗 useful links
 
 - EN [documentation](docs/src_manual.md)
